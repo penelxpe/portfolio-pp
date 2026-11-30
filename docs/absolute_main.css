@@ -5,9 +5,13 @@
         
         h1 {
             font-family: 'Titillium Web', sans-serif;
-            font-size: 7.2rem;
+            font-size: 6.2rem;
             margin-bottom: -3%;
             color: rgb(255, 0, 191)
+        }
+        
+        .default-text h1 {
+            margin-top: -5%;
         }
         
         h2 {
@@ -19,8 +23,18 @@
         
         h3 {
             font-family: 'Titillium Web', sans-serif;
-            font-size: 2.2rem;
+            font-size: 2.5rem;
             color: rgb(255, 0, 191)
+        }
+        
+        body.homepage .item:hover .hover-text h3 {
+            color: rgb(174, 173, 173);
+        }
+        
+        .description_projects h3 {
+            color: rgb(174, 173, 173);
+            text-align: right;
+            margin: 0;
         }
         
         h4 {
@@ -31,14 +45,20 @@
         }
         
         .description_projects {
+            width: 100%;
             text-align: right;
             padding-top: 2%;
-            align-items: right;
             background-color: rgba(252, 254, 255, 0.53);
             color: rgb(174, 173, 173);
             font-size: 2rem;
             font-family: 'Titillium Web', sans-serif;
-            font-weight: bold
+            font-weight: bold;
+        }
+        
+        .description_projects h3 {
+            color: rgb(174, 173, 173);
+            text-align: right;
+            margin: 0;
         }
         
         a:link {
@@ -46,18 +66,21 @@
             text-decoration: none;
         }
         
-        @media (max-width: 1000px) {
+        @media (max-width: 767px) {
             h1 {
                 font-size: 3rem;
             }
             h2 {
-                font-size: 0.25rem;
+                font-size: 2rem;
             }
             h3 {
                 font-size: 1.25rem;
             }
             h4 {
                 font-size: 0.9rem;
+            }
+            .description_projects {
+                font-size: 1rem;
             }
         }
         
@@ -106,6 +129,45 @@
         
         html::-webkit-scrollbar-thumb {
             background: rgb(255, 0, 191);
-            border: #ffffff;
+            border: #ffffff00;
             border-radius: 10px;
+        }
+        
+        @media (max-width: 700px) {
+            &:hover {
+                h1 {
+                    font-family: 'Titillium Web', sans-serif;
+                    font-size: 2.5rem;
+                    margin-bottom: -3%;
+                    color: rgb(255, 0, 191)
+                }
+                .default-text h1 {
+                    margin-top: -5%;
+                }
+                h2 {
+                    font-family: 'Titillium Web', sans-serif;
+                    font-size: 3.1rem;
+                    text-align: center;
+                    color: rgb(255, 0, 191)
+                }
+                h3 {
+                    font-family: 'Titillium Web', sans-serif;
+                    font-size: 1.2rem;
+                    color: rgb(255, 0, 191)
+                }
+                body.homepage .item:hover .hover-text h3 {
+                    color: rgb(174, 173, 173);
+                }
+                .description_projects h3 {
+                    color: rgb(174, 173, 173);
+                    text-align: right;
+                    margin: 0;
+                }
+                h4 {
+                    font-family: 'Titillium Web', sans-serif;
+                    font-size: 0.7rem;
+                    margin-top: 2%;
+                    color: rgb(255, 0, 191)
+                }
+            }
         }

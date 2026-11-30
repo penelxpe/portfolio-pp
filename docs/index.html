@@ -29,12 +29,16 @@
         <video class="videointro" autoplay muted loop playsinline webkit-playsinline preload="auto">
             <source src="portfolio_penelope_perret/material/main_material/intro_quer_opt.mp4" type="video/mp4">
         </video>
-
+        <video class="mobile-video" autoplay muted loop playsinline webkit-playsinline preload="auto">
+            <source src="portfolio_penelope_perret/material/main_material/intro_hochformat.mp4" type="video/mp4">
+        </video>
     </div>
     <script>
-        const introVideo = document.querySelector(".videointro");
+        const introVideos = document.querySelectorAll(".videointro, .mobile-video");
 
-        function playIntro() {
+        function playIntro(introVideo) {
+            if (introVideo.offsetParent === null) return;
+
             introVideo.muted = true;
             introVideo.defaultMuted = true;
             introVideo.removeAttribute("controls");
@@ -49,15 +53,22 @@
             });
         }
 
-        introVideo.addEventListener("canplay", playIntro, {
-            once: true
+        introVideos.forEach((introVideo) => {
+            introVideo.addEventListener("canplay", () => playIntro(introVideo), {
+                once: true
+            });
         });
+
         document.addEventListener("visibilitychange", () => {
-            if (!document.hidden && introVideo.paused) {
-                playIntro();
-            }
+            if (document.hidden) return;
+            introVideos.forEach((introVideo) => {
+                if (introVideo.paused) playIntro(introVideo);
+            });
         });
-        playIntro();
+
+        introVideos.forEach((introVideo) => {
+            playIntro(introVideo);
+        });
     </script>
     <div class="flex-container_homepage">
         <h2>
@@ -73,9 +84,9 @@
 
                             <div class="item-content">
 
-                                <span class="default-text">Invasive Arten</span>
+                                <span class="default-text"><h1>Invasive Arten</h1></span>
 
-                                <span class="hover-text">Motion Design</span>
+                                <span class="hover-text"><h3>Motion Design</h3></span>
 
                             </div>
 
@@ -91,8 +102,12 @@
         </video>
 
                         <div class="item-content">
-                            <span class="default-text">Lullin & Ferrari</span>
-                            <div class="hover-text">Brand Identity</div>
+                            <span class="default-text"><h1>Lullin & Ferrari</h1>
+                            </span>
+                            <div class="hover-text">
+                                <h3>Brand Identity
+                                </h3>
+                            </div>
 
                         </div>
                     </div>
@@ -105,8 +120,8 @@
         </video>
                     <a href="portfolio_penelope_perret/p3_lvf/index.html">
                         <div class="item-content">
-                            <span class="default-text">LVF</span>
-                            <span class="hover-text">Animation</span>
+                            <span class="default-text"><h1>LVF</h1></span>
+                            <span class="hover-text"><h3>Animation</h3></span>
                         </div>
                     </a>
                 </div>
@@ -120,20 +135,22 @@
 
                         <div class="item-content">
                             <div class="szeno">
-                                <span class="default-text">Welche Spinne spinnt wie?</span> </div>
-                            <span class="hover-text">Szenografie/ 3D Animation/ Epub</span>
-                        </div>
-                    </div>
+                                <span class="default-text"><h1>Welche Spinne spinnt wie?</h1></span>
+                                <span class="hover-text"><h3>Szenografie/ 3D Animation/ Epub</h3></span>
+                            </div>
 
+                        </div>
                 </a>
+                </div>
+
                 <!-- social media : 2738 -->
                 <a href="portfolio_penelope_perret/p5_bb/index.html">
                     <div class="item invasive">
                         <img class="background-video" src="portfolio_penelope_perret/material/bb/bb.jpg" alt="bouncy bongi">
 
                         <div class="item-content">
-                            <span class="default-text">Bouncy Bongi</span>
-                            <span class="hover-text">social media</span>
+                            <span class="default-text"><h1>Bouncy Bongi</h1></span>
+                            <span class="hover-text"><h3>social media</h3></span>
                         </div>
                     </div>
                 </a>
@@ -144,8 +161,8 @@
                         <video loading="lazy" class="background-video" src="portfolio_penelope_perret/material/future_frames/intro_ff.mp4" autoplay muted loop playsinline preload="auto"></video>
 
                         <div class="item-content">
-                            <span class="default-text">future frames</span>
-                            <span class="hover-text">motion design/ 3D-Animation</span>
+                            <span class="default-text"><h1>future frames</h1></span>
+                            <span class="hover-text"><h3>motion design/ 3D-Animation</h3></span>
                         </div>
                     </div>
                 </a>
@@ -154,29 +171,29 @@
                         <video loading="lazy" class="background-video" src="portfolio_penelope_perret/material/VR/intro_vr.mp4" autoplay muted loop playsinline preload="auto"></video>
 
                         <div class="item-content">
-                            <span class="default-text">hedera</span>
-                            <span class="hover-text">Virtual Reality/ 3D-Design</span>
+                            <span class="default-text"><h1>hedera</h1></span>
+                            <span class="hover-text"><h3>Virtual Reality/ 3D-Design</h3></span>
                         </div>
                     </div>
                 </a>
             </section>
             <!-- footer -->
             <div class="footer">
+                <h4>
 
-
-                <br>
-                <div class="footer-buttons">
-                    <a class="footer-button" href="mailto:penelope.perret123@gmail.com">contact</a>
-                    <a class="footer-button" href="/docs/portfolio_penelope_perret/material/main_material/CV_Pénélope_Perret.pdf" target="_blank" rel="noopener noreferrer">CV</a>
-                </div>
-                <br> All Rights Reserved to Pénélope Perret © 2026
+                    <br>
+                    <div class="footer-buttons">
+                        <a class="footer-button" href="mailto:penelope.perret123@gmail.com">contact</a>
+                        <a class="footer-button" href="/docs/portfolio_penelope_perret/material/main_material/CV_Pénélope_Perret.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+                    </div>
+                    <br> All Rights Reserved to Pénélope Perret © 2026
             </div>
             <div class="scroll">
                 <a href="#target-section" aria-label="Back to projects"><img src="/docs/portfolio_penelope_perret/material/main_material/icons/scrollpng.png" alt="scroll down"></a>
             </div>
 
-        </h2>
 
+            </h4>
 
 
 
