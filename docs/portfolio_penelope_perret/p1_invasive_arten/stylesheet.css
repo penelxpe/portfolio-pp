@@ -86,8 +86,15 @@ body {
     .video-section {
         position: relative;
         width: 100%;
-        height: 10vh;
-        height: 100svh;
+        height: auto;
         overflow: hidden;
+    }
+    .video-section iframe {
+        display: block;
+    }
+    .div2 {
+        width: 100%;
+        align-self: flex-start;
+        text-align: left;
     }
 }

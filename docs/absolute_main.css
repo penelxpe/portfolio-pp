@@ -82,6 +82,15 @@
             .description_projects {
                 font-size: 1rem;
             }
+            .scroll {
+                display: none;
+            }
+            .scroll img {
+                display: block;
+                width: 58px;
+                height: 58px;
+                object-fit: contain;
+            }
         }
         
         .project-back {

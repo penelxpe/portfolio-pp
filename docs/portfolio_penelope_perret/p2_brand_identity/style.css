@@ -139,6 +139,11 @@ body {
 }
 
 @media (max-width: 700px) {
+    .div2 {
+        width: 100%;
+        align-self: flex-start;
+        text-align: left;
+    }
     .div3 .div4 {
         flex-direction: column;
     }
@@ -159,5 +164,14 @@ body {
     .print-products img {
         flex: auto;
         width: 100%;
+    }
+    .video-section {
+        position: relative;
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+    }
+    .video-section iframe {
+        display: block;
     }
 }
