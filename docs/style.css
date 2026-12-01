@@ -185,6 +185,8 @@
                                                                                     
                                                                                     @media (max-width: 768px) {
                                                                                         .videointro-container {
+                                                                                            padding: 0;
+                                                                                            margin: 0;
                                                                                             position: absolute;
                                                                                             height: 100vh;
                                                                                             height: 100svh;
@@ -193,10 +195,12 @@
                                                                                             display: none;
                                                                                         }
                                                                                         .mobile-video {
+                                                                                            padding: 0;
+                                                                                            margin: 0;
                                                                                             display: block;
                                                                                             height: 100vh;
                                                                                             height: 100svh;
-                                                                                            object-fit: cover;
+                                                                                            object-fit: contain;
                                                                                         }
                                                                                         .container-projects {
                                                                                             margin-top: 100vh;
@@ -206,7 +210,7 @@
                                                                                         .item {
                                                                                             margin-bottom: 3%;
                                                                                             margin-top: 3%;
-                                                                                            min-height: 40vh;
+                                                                                            min-height: 20vh;
                                                                                         }
                                                                                         .item:hover {
                                                                                             transform: 0;

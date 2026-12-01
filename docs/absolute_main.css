@@ -154,9 +154,10 @@
         }
         h2 {
             font-family: 'Titillium Web', sans-serif;
-            font-size: 3.1rem;
+            font-size: 2rem;
             text-align: center;
-            color: rgb(255, 0, 191)
+            color: rgb(255, 0, 191);
+            margin-bottom: 1%;
         }
         h3 {
             font-family: 'Titillium Web', sans-serif;
@@ -169,11 +170,12 @@
         .description_projects h3 {
             color: rgb(174, 173, 173);
             text-align: right;
+            justify-content: flex-end;
             margin: 0;
         }
         h4 {
             font-family: 'Titillium Web', sans-serif;
-            font-size: 0.7rem;
+            font-size: 0.9rem;
             margin-top: 2%;
             color: rgb(255, 0, 191)
         }

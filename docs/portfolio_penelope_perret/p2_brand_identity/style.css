@@ -151,12 +151,18 @@ body {
         flex: auto;
         width: 100%;
     }
+    .div4 iframe {
+        display: block;
+        flex: auto;
+        width: 100% !important;
+    }
     .motion-videos {
-        flex-direction: column;
+        flex: auto;
+        width: 100% !important;
     }
     .motion-videos video {
         flex: auto;
-        width: 100%;
+        width: 100% !important;
     }
     .print-products {
         flex-direction: column;
@@ -173,5 +179,8 @@ body {
     }
     .video-section iframe {
         display: block;
+    }
+    h2 {
+        text-align: left;
     }
 }
