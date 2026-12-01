@@ -1,194 +1,192 @@
-        body {
-            background: #ffffff;
-            cursor: auto;
-        }
-        
+    body {
+        background: #ffffff;
+        cursor: auto;
+    }
+    
+    h1 {
+        font-family: 'Titillium Web', sans-serif;
+        font-size: 6.2rem;
+        margin-bottom: -3%;
+        color: rgb(255, 0, 191)
+    }
+    
+    .default-text h1 {
+        margin-top: -5%;
+    }
+    
+    h2 {
+        font-family: 'Titillium Web', sans-serif;
+        font-size: 3.1rem;
+        text-align: center;
+        color: rgb(255, 0, 191)
+    }
+    
+    h3 {
+        font-family: 'Titillium Web', sans-serif;
+        font-size: 2.5rem;
+        color: rgb(255, 0, 191)
+    }
+    
+    body.homepage .item:hover .hover-text h3 {
+        color: rgb(174, 173, 173);
+    }
+    
+    .description_projects h3 {
+        color: rgb(174, 173, 173);
+        text-align: right;
+        margin: 0;
+    }
+    
+    h4 {
+        font-family: 'Titillium Web', sans-serif;
+        font-size: 1.7rem;
+        margin-top: 2%;
+        color: rgb(255, 0, 191)
+    }
+    
+    .description_projects {
+        width: 100%;
+        text-align: right;
+        padding-top: 2%;
+        background-color: rgba(252, 254, 255, 0.53);
+        color: rgb(174, 173, 173);
+        font-size: 2rem;
+        font-family: 'Titillium Web', sans-serif;
+        font-weight: bold;
+    }
+    
+    .description_projects h3 {
+        color: rgb(174, 173, 173);
+        text-align: right;
+        margin: 0;
+    }
+    
+    a:link {
+        cursor: pointer;
+        text-decoration: none;
+    }
+    
+    @media (max-width: 767px) {
         h1 {
-            font-family: 'Titillium Web', sans-serif;
-            font-size: 6.2rem;
-            margin-bottom: -3%;
-            color: rgb(255, 0, 191)
+            font-size: 3rem;
         }
-        
-        .default-text h1 {
-            margin-top: -5%;
-        }
-        
         h2 {
-            font-family: 'Titillium Web', sans-serif;
-            font-size: 3.1rem;
-            text-align: center;
-            color: rgb(255, 0, 191)
-        }
-        
-        h3 {
-            font-family: 'Titillium Web', sans-serif;
-            font-size: 2.5rem;
-            color: rgb(255, 0, 191)
-        }
-        
-        body.homepage .item:hover .hover-text h3 {
-            color: rgb(174, 173, 173);
-        }
-        
-        .description_projects h3 {
-            color: rgb(174, 173, 173);
-            text-align: right;
-            margin: 0;
-        }
-        
-        h4 {
-            font-family: 'Titillium Web', sans-serif;
-            font-size: 1.7rem;
-            margin-top: 2%;
-            color: rgb(255, 0, 191)
-        }
-        
-        .description_projects {
-            width: 100%;
-            text-align: right;
-            padding-top: 2%;
-            background-color: rgba(252, 254, 255, 0.53);
-            color: rgb(174, 173, 173);
             font-size: 2rem;
-            font-family: 'Titillium Web', sans-serif;
-            font-weight: bold;
         }
-        
-        .description_projects h3 {
-            color: rgb(174, 173, 173);
-            text-align: right;
-            margin: 0;
+        h3 {
+            font-size: 1.25rem;
         }
-        
-        a:link {
-            cursor: pointer;
-            text-decoration: none;
+        h4 {
+            font-size: 0.9rem;
         }
-        
-        @media (max-width: 767px) {
-            h1 {
-                font-size: 3rem;
-            }
-            h2 {
-                font-size: 2rem;
-            }
-            h3 {
-                font-size: 1.25rem;
-            }
-            h4 {
-                font-size: 0.9rem;
-            }
-            .description_projects {
-                font-size: 1rem;
-            }
-            .scroll {
-                display: none;
-            }
-            .scroll img {
-                display: block;
-                width: 58px;
-                height: 58px;
-                object-fit: contain;
-            }
+        .description_projects {
+            font-size: 1rem;
         }
-        
-        .project-back {
-            position: fixed;
-            left: 24px;
-            top: -6px;
-            z-index: 1000;
-        }
-        
-        .project-back img {
-            display: block;
-            width: 118px;
-            height: 118px;
-            object-fit: contain;
-        }
-        
         .scroll {
-            position: fixed;
-            right: 34px;
-            bottom: 24px;
-            z-index: 1000;
+            display: none;
         }
-        
         .scroll img {
             display: block;
             width: 58px;
             height: 58px;
             object-fit: contain;
         }
-        
-        html {
-            scroll-behavior: smooth;
-            scrollbar-color: rgb(255, 0, 191) #ffffff;
-            scrollbar-width: thin;
+    }
+    
+    .project-back {
+        position: fixed;
+        left: 24px;
+        top: -6px;
+        z-index: 1000;
+    }
+    
+    .project-back img {
+        display: block;
+        width: 118px;
+        height: 118px;
+        object-fit: contain;
+    }
+    
+    .scroll {
+        position: fixed;
+        right: 34px;
+        bottom: 24px;
+        z-index: 1000;
+    }
+    
+    .scroll img {
+        display: block;
+        width: 58px;
+        height: 58px;
+        object-fit: contain;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+        scrollbar-color: rgb(255, 0, 191) #ffffff;
+        scrollbar-width: thin;
+    }
+    
+    html::-webkit-scrollbar {
+        width: 12px;
+    }
+    
+    html::-webkit-scrollbar-track {
+        background: rgb(255, 0, 191);
+        border-radius: 10px;
+    }
+    
+    html::-webkit-scrollbar-thumb {
+        background: rgb(255, 0, 191);
+        border: #ffffff00;
+        border-radius: 10px;
+    }
+    
+    @media (max-width: 700px) {
+        h1 {
+            font-family: 'Titillium Web', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: -3%;
+            color: rgb(255, 0, 191)
         }
-        
-        html::-webkit-scrollbar {
-            width: 12px;
+        .default-text h1 {
+            margin-top: -5%;
         }
-        
-        html::-webkit-scrollbar-track {
-            background: rgb(255, 0, 191);
-            border-radius: 10px;
+        h2 {
+            font-family: 'Titillium Web', sans-serif;
+            font-size: 3.1rem;
+            text-align: center;
+            color: rgb(255, 0, 191)
         }
-        
-        html::-webkit-scrollbar-thumb {
-            background: rgb(255, 0, 191);
-            border: #ffffff00;
-            border-radius: 10px;
+        h3 {
+            font-family: 'Titillium Web', sans-serif;
+            font-size: 1.2rem;
+            color: rgb(255, 0, 191)
         }
-        
-        @media (max-width: 700px) {
-            &:hover {
-                h1 {
-                    font-family: 'Titillium Web', sans-serif;
-                    font-size: 2.5rem;
-                    margin-bottom: -3%;
-                    color: rgb(255, 0, 191)
-                }
-                .default-text h1 {
-                    margin-top: -5%;
-                }
-                h2 {
-                    font-family: 'Titillium Web', sans-serif;
-                    font-size: 3.1rem;
-                    text-align: center;
-                    color: rgb(255, 0, 191)
-                }
-                h3 {
-                    font-family: 'Titillium Web', sans-serif;
-                    font-size: 1.2rem;
-                    color: rgb(255, 0, 191)
-                }
-                body.homepage .item:hover .hover-text h3 {
-                    color: rgb(174, 173, 173);
-                }
-                .description_projects h3 {
-                    color: rgb(174, 173, 173);
-                    text-align: right;
-                    margin: 0;
-                }
-                h4 {
-                    font-family: 'Titillium Web', sans-serif;
-                    font-size: 0.7rem;
-                    margin-top: 2%;
-                    color: rgb(255, 0, 191)
-                }
-                .project-back {
-                    position: fixed;
-                    left: -4px;
-                    top: -10px;
-                    z-index: 1000;
-                }
-                .project-back img {
-                    display: block;
-                    width: 80px;
-                    height: 80px;
-                    object-fit: contain;
-                }
-            }
+        body.homepage .item:hover .hover-text h3 {
+            color: rgb(174, 173, 173);
         }
+        .description_projects h3 {
+            color: rgb(174, 173, 173);
+            text-align: right;
+            margin: 0;
+        }
+        h4 {
+            font-family: 'Titillium Web', sans-serif;
+            font-size: 0.7rem;
+            margin-top: 2%;
+            color: rgb(255, 0, 191)
+        }
+        .project-back {
+            position: fixed;
+            left: 10px;
+            top: -10px;
+            z-index: 1000;
+        }
+        .project-back img {
+            display: block;
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+    }
