@@ -178,5 +178,17 @@
                     margin-top: 2%;
                     color: rgb(255, 0, 191)
                 }
+                .project-back {
+                    position: fixed;
+                    left: -4px;
+                    top: -10px;
+                    z-index: 1000;
+                }
+                .project-back img {
+                    display: block;
+                    width: 80px;
+                    height: 80px;
+                    object-fit: contain;
+                }
             }
         }
