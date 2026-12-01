@@ -80,3 +80,22 @@ body {
 .div5 {
     width: 100%;
 }
+
+@media (max-width: 768px) {
+    .video-section {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .video-section iframe {
+        display: block;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        transform: none;
+    }
+}

@@ -123,29 +123,42 @@
     
     html {
         scroll-behavior: smooth;
-        scrollbar-color: rgb(255, 0, 191) #ffffff;
-        scrollbar-width: thin;
+        scrollbar-width: none;
     }
     
     html::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .custom-scrollbar {
+        position: fixed;
+        inset: 0 0 0 auto;
+        z-index: 2001;
         width: 12px;
+        background: transparent;
+        touch-action: none;
+        cursor: pointer;
     }
     
-    html::-webkit-scrollbar-track {
-        background: rgb(255, 0, 191);
+    .custom-scrollbar__thumb {
+        position: absolute;
+        top: 0;
+        right: 3px;
+        width: 6px;
+        min-height: 24px;
         border-radius: 10px;
+        background: rgb(255, 0, 191);
+        cursor: grab;
     }
     
-    html::-webkit-scrollbar-thumb {
-        background: rgb(255, 0, 191);
-        border: #ffffff00;
-        border-radius: 10px;
+    .custom-scrollbar__thumb:active {
+        cursor: grabbing;
     }
     
     @media (max-width: 700px) {
         h1 {
             font-family: 'Titillium Web', sans-serif;
-            font-size: 2.5rem;
+            font-size: 3rem;
             margin-bottom: -3%;
             color: rgb(255, 0, 191)
         }
@@ -155,9 +168,9 @@
         h2 {
             font-family: 'Titillium Web', sans-serif;
             font-size: 2rem;
-            text-align: center;
+            text-align: left;
             color: rgb(255, 0, 191);
-            margin-bottom: 1%;
+            margin-bottom: -1%;
         }
         h3 {
             font-family: 'Titillium Web', sans-serif;
