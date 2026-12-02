@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sketch</title>
+    <title>Portfolio - Pénélope Perret</title>
+    <link rel="icon" type="images/png" href="/docs/portfolio_penelope_perret/material/main_material/icons/icon.png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
     </style>
@@ -19,48 +19,48 @@
     <script src="scrollbar.js" defer></script>
 </head>
 
-<body class="homepage">
+<body class="homepage ">
     <script src="sketch.js"></script>
 
 
 
 
 
-    <div class="videointro-container">
-        <video class="videointro" autoplay muted loop playsinline webkit-playsinline preload="auto">
-            <source src="portfolio_penelope_perret/material/main_material/intro_quer_opt.mp4" type="video/mp4">
+    <div class="videointro-container ">
+        <video class="videointro " autoplay muted loop playsinline webkit-playsinline preload="auto ">
+            <source src="portfolio_penelope_perret/material/main_material/intro_quer_opt.mp4 " type="video/mp4 ">
         </video>
-        <video class="mobile-video" autoplay muted loop playsinline webkit-playsinline preload="auto">
-            <source src="portfolio_penelope_perret/material/main_material/intro_hochformat.mp4" type="video/mp4">
+        <video class="mobile-video " autoplay muted loop playsinline webkit-playsinline preload="auto ">
+            <source src="portfolio_penelope_perret/material/main_material/intro_hochformat.mp4 " type="video/mp4 ">
         </video>
     </div>
     <script>
-        const introVideos = document.querySelectorAll(".videointro, .mobile-video");
+        const introVideos = document.querySelectorAll(".videointro, .mobile-video ");
 
         function playIntro(introVideo) {
             if (introVideo.offsetParent === null) return;
 
             introVideo.muted = true;
             introVideo.defaultMuted = true;
-            introVideo.removeAttribute("controls");
+            introVideo.removeAttribute("controls ");
             introVideo.play().then(() => {
-                introVideo.classList.remove("autoplay-blocked");
+                introVideo.classList.remove("autoplay-blocked ");
             }).catch((error) => {
-                introVideo.classList.add("autoplay-blocked");
+                introVideo.classList.add("autoplay-blocked ");
                 if (!introVideo.dataset.autoplayWarningShown) {
-                    console.warn("Intro video autoplay was blocked by the browser.", error);
-                    introVideo.dataset.autoplayWarningShown = "true";
+                    console.warn("Intro video autoplay was blocked by the browser. ", error);
+                    introVideo.dataset.autoplayWarningShown = "true ";
                 }
             });
         }
 
         introVideos.forEach((introVideo) => {
-            introVideo.addEventListener("canplay", () => playIntro(introVideo), {
+            introVideo.addEventListener("canplay ", () => playIntro(introVideo), {
                 once: true
             });
         });
 
-        document.addEventListener("visibilitychange", () => {
+        document.addEventListener("visibilitychange ", () => {
             if (document.hidden) return;
             introVideos.forEach((introVideo) => {
                 if (introVideo.paused) playIntro(introVideo);
@@ -71,23 +71,23 @@
             playIntro(introVideo);
         });
     </script>
-    <div class="flex-container_homepage">
+    <div class="flex-container_homepage ">
         <h2>
             <!-- Invasive Arten -->
-            <section class="container-projects">
-                <section id="target-section">
-                    <a href="portfolio_penelope_perret/p1_invasive_arten/index_p1.html">
-                        <div class="item invasive">
+            <section class="container-projects ">
+                <section id="target-section ">
+                    <a href="portfolio_penelope_perret/p1_invasive_arten/index_p1.html ">
+                        <div class="item invasive ">
 
-                            <video loading="lazy" class="background-video" autoplay muted playsinline loop="auto">
-            <source src="portfolio_penelope_perret/material/invasive_arten/teaser_invasive_arten.mp4" type="video/mp4">
+                            <video loading="lazy " class="background-video " autoplay muted playsinline loop="auto ">
+            <source src="portfolio_penelope_perret/material/invasive_arten/teaser_invasive_arten.mp4 " type="video/mp4 ">
         </video>
 
-                            <div class="item-content">
+                            <div class="item-content ">
 
-                                <span class="default-text"><h1>Invasive Arten</h1></span>
+                                <span class="default-text "><h1>Invasive Arten</h1></span>
 
-                                <span class="hover-text"><h3>Motion Design</h3></span>
+                                <span class="hover-text "><h3>Motion Design</h3></span>
 
                             </div>
 
@@ -96,16 +96,16 @@
 
                 </section>
                 <!-- Brand Identity -->
-                <a href="portfolio_penelope_perret/p2_brand_identity/index.html">
-                    <div class="item invasive">
-                        <video loading="lazy" class="background-video" autoplay muted loop playsinline preload="auto">
-            <source src="portfolio_penelope_perret/material/brand_identity/mouse.mp4" type="video/mp4">
+                <a href="portfolio_penelope_perret/p2_brand_identity/index.html ">
+                    <div class="item invasive ">
+                        <video loading="lazy " class="background-video " autoplay muted loop playsinline preload="auto ">
+            <source src="portfolio_penelope_perret/material/brand_identity/mouse.mp4 " type="video/mp4 ">
         </video>
 
-                        <div class="item-content">
-                            <span class="default-text"><h1>Lullin & Ferrari</h1>
+                        <div class="item-content ">
+                            <span class="default-text "><h1>Lullin & Ferrari</h1>
                             </span>
-                            <div class="hover-text">
+                            <div class="hover-text ">
                                 <h3>Brand Identity
                                 </h3>
                             </div>
@@ -115,29 +115,29 @@
                 </a>
 
                 <!-- LVF -->
-                <div class="item invasive">
-                    <video class="background-video" autoplay muted loop playsinline preload="auto">
-            <source loading="lazy" src="portfolio_penelope_perret/material/lvf/cloth_close_up_background.mp4" type="video/mp4">
+                <div class="item invasive ">
+                    <video class="background-video " autoplay muted loop playsinline preload="auto ">
+            <source loading="lazy " src="portfolio_penelope_perret/material/lvf/cloth_close_up_background.mp4 " type="video/mp4 ">
         </video>
-                    <a href="portfolio_penelope_perret/p3_lvf/index.html">
-                        <div class="item-content">
-                            <span class="default-text"><h1>LVF</h1></span>
-                            <span class="hover-text"><h3>Animation</h3></span>
+                    <a href="portfolio_penelope_perret/p3_lvf/index.html ">
+                        <div class="item-content ">
+                            <span class="default-text "><h1>LVF</h1></span>
+                            <span class="hover-text "><h3>Animation</h3></span>
                         </div>
                     </a>
                 </div>
 
                 <!-- Szenographie -->
-                <a href="portfolio_penelope_perret/p4_spinnenarten/index.html">
-                    <div class="item invasive">
-                        <video loading="lazy" class="background-video" autoplay muted loop playsinline preload="auto">
-                <source src="portfolio_penelope_perret/material/szeno/szeno_spinne.mp4" type="video/mp4">
+                <a href="portfolio_penelope_perret/p4_spinnenarten/index.html ">
+                    <div class="item invasive ">
+                        <video loading="lazy " class="background-video " autoplay muted loop playsinline preload="auto ">
+                <source src="portfolio_penelope_perret/material/szeno/szeno_spinne.mp4 " type="video/mp4 ">
             </video>
 
-                        <div class="item-content">
-                            <div class="szeno">
-                                <span class="default-text"><h1>Welche Spinne spinnt wie?</h1></span>
-                                <span class="hover-text"><h3>Szenografie/ 3D Animation/ Epub</h3></span>
+                        <div class="item-content ">
+                            <div class="szeno ">
+                                <span class="default-text "><h1>Welche Spinne spinnt wie?</h1></span>
+                                <span class="hover-text "><h3>Szenografie/ 3D Animation/ Epub</h3></span>
                             </div>
 
                         </div>
@@ -145,52 +145,52 @@
                 </div>
 
                 <!-- social media : 2738 -->
-                <a href="portfolio_penelope_perret/p5_bb/index.html">
-                    <div class="item invasive">
-                        <img class="background-video" src="portfolio_penelope_perret/material/bb/bb.jpg" alt="bouncy bongi">
+                <a href="portfolio_penelope_perret/p5_bb/index.html ">
+                    <div class="item invasive ">
+                        <img class="background-video " src="portfolio_penelope_perret/material/bb/bb.jpg " alt="bouncy bongi ">
 
-                        <div class="item-content">
-                            <span class="default-text"><h1>Bouncy Bongi</h1></span>
-                            <span class="hover-text"><h3>social media</h3></span>
+                        <div class="item-content ">
+                            <span class="default-text "><h1>Bouncy Bongi</h1></span>
+                            <span class="hover-text "><h3>social media</h3></span>
                         </div>
                     </div>
                 </a>
 
                 <!--futre frames-->
-                <a href="portfolio_penelope_perret/p6_future_frames/index.html">
-                    <div class="item invasive">
-                        <video loading="lazy" class="background-video" src="portfolio_penelope_perret/material/future_frames/intro_ff.mp4" autoplay muted loop playsinline preload="auto"></video>
+                <a href="portfolio_penelope_perret/p6_future_frames/index.html ">
+                    <div class="item invasive ">
+                        <video loading="lazy " class="background-video " src="portfolio_penelope_perret/material/future_frames/intro_ff.mp4 " autoplay muted loop playsinline preload="auto "></video>
 
-                        <div class="item-content">
-                            <span class="default-text"><h1>future frames</h1></span>
-                            <span class="hover-text"><h3>motion design/ 3D-Animation</h3></span>
+                        <div class="item-content ">
+                            <span class="default-text "><h1>future frames</h1></span>
+                            <span class="hover-text "><h3>motion design/ 3D-Animation</h3></span>
                         </div>
                     </div>
                 </a>
-                <a href="portfolio_penelope_perret/p7_VR/index.html">
-                    <div class="item invasive">
-                        <video loading="lazy" class="background-video" src="portfolio_penelope_perret/material/VR/intro_vr.mp4" autoplay muted loop playsinline preload="auto"></video>
+                <a href="portfolio_penelope_perret/p7_VR/index.html ">
+                    <div class="item invasive ">
+                        <video loading="lazy " class="background-video " src="portfolio_penelope_perret/material/VR/intro_vr.mp4 " autoplay muted loop playsinline preload="auto "></video>
 
-                        <div class="item-content">
-                            <span class="default-text"><h1>hedera</h1></span>
-                            <span class="hover-text"><h3>Virtual Reality/ 3D-Design</h3></span>
+                        <div class="item-content ">
+                            <span class="default-text "><h1>hedera</h1></span>
+                            <span class="hover-text "><h3>Virtual Reality/ 3D-Design</h3></span>
                         </div>
                     </div>
                 </a>
             </section>
             <!-- footer -->
-            <div class="footer">
+            <div class="footer ">
                 <h4>
 
                     <br>
-                    <div class="footer-buttons">
-                        <a class="footer-button" href="mailto:penelope.perret123@gmail.com">contact</a>
-                        <a class="footer-button" href="/docs/portfolio_penelope_perret/material/main_material/CV_Pénélope_Perret.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+                    <div class="footer-buttons ">
+                        <a class="footer-button " href="mailto:penelope.perret123@gmail.com ">contact</a>
+                        <a class="footer-button " href="/docs/portfolio_penelope_perret/material/main_material/CV_Pénélope_Perret.pdf " target="_blank " rel="noopener noreferrer ">CV</a>
                     </div>
                     <br> All Rights Reserved to Pénélope Perret © 2026
             </div>
-            <div class="scroll">
-                <a href="#target-section" aria-label="Back to projects"><img src="/docs/portfolio_penelope_perret/material/main_material/icons/scrollpng.png" alt="scroll down"></a>
+            <div class="scroll ">
+                <a href="#target-section " aria-label="Back to projects "><img src="/docs/portfolio_penelope_perret/material/main_material/icons/scrollpng.png " alt="scroll down "></a>
             </div>
 
 

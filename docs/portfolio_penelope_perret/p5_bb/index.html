@@ -7,7 +7,9 @@
     <link rel="stylesheet" type="text/css" href="style.css">
     <link rel="stylesheet" type="text/css" href="../../absolute_main.css">
     <script src="../../scrollbar.js" defer></script>
-    <title>Document</title>
+    <script src="slider.js" defer></script>
+    <title>Bouncy Bongi - social media</title>
+    <link rel="icon" type="images/png" href="/docs/portfolio_penelope_perret/material/main_material/icons/icon.png">
 </head>
 
 <body>
@@ -35,12 +37,15 @@
                 </div>
             </section>
             <h2>Artist Rider</h2>
-            <div class="artist-rider-gallery">
-                <img src="../material/bb/artist_rider/artist_rider-02.jpg" alt="artist_rider_02">
-                <img src="../material/bb/artist_rider/artist_rider-01.jpg" alt="artist_rider_01">
-
-                <img src="../material/bb/artist_rider/artist_rider-03.jpg" alt="artist_rider_03">
-                <img src="../material/bb/artist_rider/artist_rider-04.jpg" alt="artist_rider_04">
+            <div class="gallery-slider">
+                <div class="artist-rider-gallery gallery-slider__track">
+                    <img src="../material/bb/artist_rider/artist_rider-02.jpg" alt="artist_rider_02">
+                    <img src="../material/bb/artist_rider/artist_rider-01.jpg" alt="artist_rider_01">
+                    <img src="../material/bb/artist_rider/artist_rider-03.jpg" alt="artist_rider_03">
+                    <img src="../material/bb/artist_rider/artist_rider-04.jpg" alt="artist_rider_04">
+                </div>
+                <button class="gallery-slider__button gallery-slider__previous" type="button" aria-label="Previous artist rider image">&lt;</button>
+                <button class="gallery-slider__button gallery-slider__next" type="button" aria-label="Next artist rider image">&gt;</button>
             </div>
             <h2>Social Media Assets</h2>
             <div class="highlights">
@@ -59,10 +64,14 @@
                 <img src="../material/bb/highlights/icons_13.avif" alt="13.png">
             </div>
             <h2>Introduction Post</h2>
-            <div class="post">
-                <img src="../material/bb/social_media/post_1.avif">
-                <img src="../material/bb/social_media/post_2.avif">
-                <img src="../material/bb/social_media/post_3.avif">
+            <div class="gallery-slider">
+                <div class="post gallery-slider__track">
+                    <img src="../material/bb/social_media/post_1.avif" alt="Introduction post 1">
+                    <img src="../material/bb/social_media/post_2.avif" alt="Introduction post 2">
+                    <img src="../material/bb/social_media/post_3.avif" alt="Introduction post 3">
+                </div>
+                <button class="gallery-slider__button gallery-slider__previous" type="button" aria-label="Previous social media post">&lt;</button>
+                <button class="gallery-slider__button gallery-slider__next" type="button" aria-label="Next social media post">&gt;</button>
             </div>
             <h2>Stickers</h2>
             <div class="sticker">
