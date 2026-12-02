@@ -87,7 +87,6 @@ body {
         width: 100%;
         height: auto;
     }
-
     .video-section iframe {
         display: block;
         position: relative;
@@ -97,5 +96,8 @@ body {
         height: auto;
         aspect-ratio: 16 / 9;
         transform: none;
+    }
+    h3 {
+        margin-top: -2%;
     }
 }
