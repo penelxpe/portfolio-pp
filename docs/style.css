@@ -212,9 +212,17 @@
                                                                                             min-height: 20vh;
                                                                                         }
                                                                                         .item:hover {
-                                                                                            transform: 0;
+                                                                                            height: auto;
+                                                                                            transform: none;
                                                                                         }
-                                                                                        .item video.background-video {
+                                                                                        .item:hover,
+                                                                                        .item:hover * {
+                                                                                            cursor: auto;
+                                                                                        }
+                                                                                        .item:hover .hover-text {
+                                                                                            display: none;
+                                                                                        }
+                                                                                        .item .background-video {
                                                                                             opacity: 1;
                                                                                         }
                                                                                     }

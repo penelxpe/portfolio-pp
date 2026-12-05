@@ -1,236 +1,236 @@
-                                                                                                                        .preview {
-                                                                                                                        position: relative;
-                                                                                                                        width: 100%;
-                                                                                                                        height: 100vh;
-                                                                                                                        height: 100svh;
-                                                                                                                        overflow: hidden;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .preview_img {
-                                                                                                                        position: absolute;
-                                                                                                                        inset: 0;
-                                                                                                                        width: 100%;
-                                                                                                                        height: 100%;
-                                                                                                                        object-fit: cover;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .content-section {
-                                                                                                                        position: relative;
-                                                                                                                        width: 100%;
-                                                                                                                        min-height: 100vh;
-                                                                                                                        background: #fff;
-                                                                                                                    }
-                                                                                                                    /* GRID */
-                                                                                                                    
-                                                                                                                    .parent {
-                                                                                                                        display: flex;
-                                                                                                                        flex-direction: column;
-                                                                                                                        align-items: flex-start;
-                                                                                                                        gap: 14px;
-                                                                                                                        padding-left: 3%;
-                                                                                                                        padding-right: 3%;
-                                                                                                                        height: fit-content
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .div1,
-                                                                                                                    .div4,
-                                                                                                                    .div5 {
-                                                                                                                        width: 66.6667%;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .div1 {
-                                                                                                                        align-self: flex-end;
-                                                                                                                        text-align: right;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .div2 {
-                                                                                                                        width: 66.6667%;
-                                                                                                                        align-self: flex-start;
-                                                                                                                        text-align: left;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .div2 h2 {
-                                                                                                                        text-align: left;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .artist-rider-gallery {
-                                                                                                                        display: flex;
-                                                                                                                        flex-wrap: nowrap;
-                                                                                                                        gap: 1.25rem;
-                                                                                                                        width: 100%;
-                                                                                                                        align-self: flex-start;
-                                                                                                                        overflow-x: auto;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .gallery-slider {
-                                                                                                                        position: relative;
-                                                                                                                        width: 100%;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .gallery-slider__button {
-                                                                                                                        display: none;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .artist-rider-gallery img {
-                                                                                                                        display: block;
-                                                                                                                        width: calc(25% - 0.9375rem);
-                                                                                                                        min-width: 220px;
-                                                                                                                        height: auto;
-                                                                                                                        object-fit: contain;
-                                                                                                                        flex: 0 0 auto;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .highlights {
-                                                                                                                        display: grid;
-                                                                                                                        grid-template-columns: repeat(6, minmax(110px, 1fr));
-                                                                                                                        gap: 1.25rem;
-                                                                                                                        width: 100%;
-                                                                                                                        align-self: flex-start;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .highlights img {
-                                                                                                                        display: block;
-                                                                                                                        width: 100%;
-                                                                                                                        height: auto;
-                                                                                                                        object-fit: contain;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .post {
-                                                                                                                        display: flex;
-                                                                                                                        flex-wrap: nowrap;
-                                                                                                                        gap: 1.25rem;
-                                                                                                                        width: 100%;
-                                                                                                                        align-self: flex-start;
-                                                                                                                        overflow-x: auto;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .post img {
-                                                                                                                        display: block;
-                                                                                                                        width: calc(25% - 0.9375rem);
-                                                                                                                        min-width: 220px;
-                                                                                                                        height: auto;
-                                                                                                                        object-fit: contain;
-                                                                                                                        flex: 0 0 auto;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .sticker {
-                                                                                                                        display: flex;
-                                                                                                                        flex-wrap: nowrap;
-                                                                                                                        gap: 1.25rem;
-                                                                                                                        width: 100%;
-                                                                                                                        align-self: flex-start;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    .sticker img {
-                                                                                                                        display: block;
-                                                                                                                        width: 33%;
-                                                                                                                        height: auto;
-                                                                                                                        object-fit: contain;
-                                                                                                                        align-self: flex-start;
-                                                                                                                    }
-                                                                                                                    
-                                                                                                                    @media (max-width: 700px) {
-                                                                                                                        * {
-                                                                                                                            box-sizing: border-box;
-                                                                                                                        }
-                                                                                                                        html,
-                                                                                                                        body {
-                                                                                                                            width: 100%;
-                                                                                                                            max-width: 100%;
-                                                                                                                            margin: 0;
-                                                                                                                            overflow-x: hidden;
-                                                                                                                        }
-                                                                                                                        .preview {
-                                                                                                                            height: auto;
-                                                                                                                        }
-                                                                                                                        .preview_img {
-                                                                                                                            position: relative;
-                                                                                                                            width: 100%;
-                                                                                                                            height: auto;
-                                                                                                                            overflow: hidden;
-                                                                                                                        }
-                                                                                                                        .content-section {
-                                                                                                                            min-height: 0;
-                                                                                                                        }
-                                                                                                                        .parent {
-                                                                                                                            width: 100%;
-                                                                                                                            padding-left: 3%;
-                                                                                                                            padding-right: 3%;
-                                                                                                                            gap: 2.5rem;
-                                                                                                                        }
-                                                                                                                        #target-section {
-                                                                                                                            width: 100%;
-                                                                                                                        }
-                                                                                                                        .div1,
-                                                                                                                        .div2 {
-                                                                                                                            width: 100%;
-                                                                                                                        }
-                                                                                                                        .div1 {
-                                                                                                                            align-self: flex-end;
-                                                                                                                        }
-                                                                                                                        .div2 {
-                                                                                                                            margin-top: 1rem;
-                                                                                                                        }
-                                                                                                                        .artist-rider-gallery,
-                                                                                                                        .post {
-                                                                                                                            width: 100%;
-                                                                                                                            scroll-snap-type: x mandatory;
-                                                                                                                            -webkit-overflow-scrolling: touch;
-                                                                                                                        }
-                                                                                                                        .artist-rider-gallery,
-                                                                                                                        .post {
-                                                                                                                            gap: 0;
-                                                                                                                            scrollbar-width: none;
-                                                                                                                        }
-                                                                                                                        .artist-rider-gallery::-webkit-scrollbar,
-                                                                                                                        .post::-webkit-scrollbar {
-                                                                                                                            display: none;
-                                                                                                                        }
-                                                                                                                        .artist-rider-gallery img,
-                                                                                                                        .post img {
-                                                                                                                            flex: 0 0 100%;
-                                                                                                                            width: 100%;
-                                                                                                                            max-width: 100%;
-                                                                                                                            min-width: 0;
-                                                                                                                            scroll-snap-align: start;
-                                                                                                                        }
-                                                                                                                        .gallery-slider__button {
-                                                                                                                            position: absolute;
-                                                                                                                            top: 107%;
-                                                                                                                            z-index: 1;
-                                                                                                                            display: grid;
-                                                                                                                            place-items: center;
-                                                                                                                            width: 2.95rem;
-                                                                                                                            height: 2.75rem;
-                                                                                                                            border-top: 5%;
-                                                                                                                            border: 0;
-                                                                                                                            border-radius: 100%;
-                                                                                                                            background: rgb(255, 0, 191);
-                                                                                                                            color: #fff;
-                                                                                                                            font-size: 1.5rem;
-                                                                                                                            line-height: 1;
-                                                                                                                            transform: translateY(-50%);
-                                                                                                                        }
-                                                                                                                        .gallery-slider__button:disabled {
-                                                                                                                            opacity: 0.45;
-                                                                                                                        }
-                                                                                                                        .gallery-slider__previous {
-                                                                                                                            left: 0rem;
-                                                                                                                        }
-                                                                                                                        .gallery-slider__next {
-                                                                                                                            right: 0rem;
-                                                                                                                        }
-                                                                                                                        .highlights {
-                                                                                                                            display: grid;
-                                                                                                                            grid-template-columns: repeat(4, minmax(0, 1fr));
-                                                                                                                            gap: 0.75rem;
-                                                                                                                        }
-                                                                                                                        .highlights img {
-                                                                                                                            width: 100%;
-                                                                                                                            max-width: 100%;
-                                                                                                                        }
-                                                                                                                        .sticker img {
-                                                                                                                            overflow: none;
-                                                                                                                            width: 66.6666666667%;
-                                                                                                                            min-width: 0;
-                                                                                                                        }
+                                                                                                                                            .preview {
+                                                                                                                                            position: relative;
+                                                                                                                                            width: 100%;
+                                                                                                                                            height: 100vh;
+                                                                                                                                            height: 100svh;
+                                                                                                                                            overflow: hidden;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .preview_img {
+                                                                                                                                            position: absolute;
+                                                                                                                                            inset: 0;
+                                                                                                                                            width: 100%;
+                                                                                                                                            height: 100%;
+                                                                                                                                            object-fit: cover;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .content-section {
+                                                                                                                                            position: relative;
+                                                                                                                                            width: 100%;
+                                                                                                                                            min-height: 100vh;
+                                                                                                                                            background: #fff;
+                                                                                                                                        }
+                                                                                                                                        /* GRID */
+                                                                                                                                        
+                                                                                                                                        .parent {
+                                                                                                                                            display: flex;
+                                                                                                                                            flex-direction: column;
+                                                                                                                                            align-items: flex-start;
+                                                                                                                                            gap: 14px;
+                                                                                                                                            padding-left: 3%;
+                                                                                                                                            padding-right: 3%;
+                                                                                                                                            height: fit-content
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .div1,
+                                                                                                                                        .div4,
+                                                                                                                                        .div5 {
+                                                                                                                                            width: 66.6667%;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .div1 {
+                                                                                                                                            align-self: flex-end;
+                                                                                                                                            text-align: right;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .div2 {
+                                                                                                                                            width: 66.6667%;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                            text-align: left;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .div2 h2 {
+                                                                                                                                            text-align: left;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .artist-rider-gallery {
+                                                                                                                                            display: flex;
+                                                                                                                                            flex-wrap: nowrap;
+                                                                                                                                            gap: 1.25rem;
+                                                                                                                                            width: 100%;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                            overflow-x: auto;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .gallery-slider {
+                                                                                                                                            position: relative;
+                                                                                                                                            width: 100%;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .gallery-slider__button {
+                                                                                                                                            display: none;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .artist-rider-gallery img {
+                                                                                                                                            display: block;
+                                                                                                                                            width: calc(25% - 0.9375rem);
+                                                                                                                                            min-width: 220px;
+                                                                                                                                            height: auto;
+                                                                                                                                            object-fit: contain;
+                                                                                                                                            flex: 0 0 auto;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .highlights {
+                                                                                                                                            display: grid;
+                                                                                                                                            grid-template-columns: repeat(6, minmax(110px, 1fr));
+                                                                                                                                            gap: 1.25rem;
+                                                                                                                                            width: 100%;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .highlights img {
+                                                                                                                                            display: block;
+                                                                                                                                            width: 100%;
+                                                                                                                                            height: auto;
+                                                                                                                                            object-fit: contain;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .post {
+                                                                                                                                            display: flex;
+                                                                                                                                            flex-wrap: nowrap;
+                                                                                                                                            gap: 1.25rem;
+                                                                                                                                            width: 100%;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                            overflow-x: auto;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .post img {
+                                                                                                                                            display: block;
+                                                                                                                                            width: calc(25% - 0.9375rem);
+                                                                                                                                            min-width: 220px;
+                                                                                                                                            height: auto;
+                                                                                                                                            object-fit: contain;
+                                                                                                                                            flex: 0 0 auto;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .sticker {
+                                                                                                                                            display: flex;
+                                                                                                                                            flex-wrap: nowrap;
+                                                                                                                                            gap: 1.25rem;
+                                                                                                                                            width: 100%;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        .sticker img {
+                                                                                                                                            display: block;
+                                                                                                                                            width: 33%;
+                                                                                                                                            height: auto;
+                                                                                                                                            object-fit: contain;
+                                                                                                                                            align-self: flex-start;
+                                                                                                                                        }
+                                                                                                                                        
+                                                                                                                                        @media (max-width: 700px) {
+                                                                                                                                            * {
+                                                                                                                                                box-sizing: border-box;
+                                                                                                                                            }
+                                                                                                                                            html,
+                                                                                                                                            body {
+                                                                                                                                                width: 100%;
+                                                                                                                                                max-width: 100%;
+                                                                                                                                                margin: 0;
+                                                                                                                                                overflow-x: hidden;
+                                                                                                                                            }
+                                                                                                                                            .preview {
+                                                                                                                                                height: auto;
+                                                                                                                                            }
+                                                                                                                                            .preview_img {
+                                                                                                                                                position: relative;
+                                                                                                                                                width: 100%;
+                                                                                                                                                height: auto;
+                                                                                                                                                overflow: hidden;
+                                                                                                                                            }
+                                                                                                                                            .content-section {
+                                                                                                                                                min-height: 0;
+                                                                                                                                            }
+                                                                                                                                            .parent {
+                                                                                                                                                width: 100%;
+                                                                                                                                                padding-left: 3%;
+                                                                                                                                                padding-right: 3%;
+                                                                                                                                                gap: 2.5rem;
+                                                                                                                                            }
+                                                                                                                                            #target-section {
+                                                                                                                                                width: 100%;
+                                                                                                                                            }
+                                                                                                                                            .div1,
+                                                                                                                                            .div2 {
+                                                                                                                                                width: 100%;
+                                                                                                                                            }
+                                                                                                                                            .div1 {
+                                                                                                                                                align-self: flex-end;
+                                                                                                                                            }
+                                                                                                                                            .div2 {
+                                                                                                                                                margin-top: 1rem;
+                                                                                                                                            }
+                                                                                                                                            .artist-rider-gallery,
+                                                                                                                                            .post {
+                                                                                                                                                width: 100%;
+                                                                                                                                                scroll-snap-type: x mandatory;
+                                                                                                                                                -webkit-overflow-scrolling: touch;
+                                                                                                                                            }
+                                                                                                                                            .artist-rider-gallery,
+                                                                                                                                            .post {
+                                                                                                                                                gap: 0;
+                                                                                                                                                scrollbar-width: none;
+                                                                                                                                            }
+                                                                                                                                            .artist-rider-gallery::-webkit-scrollbar,
+                                                                                                                                            .post::-webkit-scrollbar {
+                                                                                                                                                display: none;
+                                                                                                                                            }
+                                                                                                                                            .artist-rider-gallery img,
+                                                                                                                                            .post img {
+                                                                                                                                                flex: 0 0 100%;
+                                                                                                                                                width: 100%;
+                                                                                                                                                max-width: 100%;
+                                                                                                                                                min-width: 0;
+                                                                                                                                                scroll-snap-align: start;
+                                                                                                                                            }
+                                                                                                                                            .gallery-slider__button {
+                                                                                                                                                position: absolute;
+                                                                                                                                                top: 107%;
+                                                                                                                                                z-index: 1;
+                                                                                                                                                display: grid;
+                                                                                                                                                place-items: center;
+                                                                                                                                                width: 2.95rem;
+                                                                                                                                                height: 2.75rem;
+                                                                                                                                                border-top: 5%;
+                                                                                                                                                border: 0;
+                                                                                                                                                border-radius: 100%;
+                                                                                                                                                background: rgb(255, 0, 191);
+                                                                                                                                                color: #fff;
+                                                                                                                                                font-size: 1.5rem;
+                                                                                                                                                line-height: 1;
+                                                                                                                                                transform: translateY(-50%);
+                                                                                                                                            }
+                                                                                                                                            .gallery-slider__button:disabled {
+                                                                                                                                                opacity: 0.45;
+                                                                                                                                            }
+                                                                                                                                            .gallery-slider__previous {
+                                                                                                                                                left: 0rem;
+                                                                                                                                            }
+                                                                                                                                            .gallery-slider__next {
+                                                                                                                                                right: 0rem;
+                                                                                                                                            }
+                                                                                                                                            .highlights {
+                                                                                                                                                display: grid;
+                                                                                                                                                grid-template-columns: repeat(4, minmax(0, 1fr));
+                                                                                                                                                gap: 0.75rem;
+                                                                                                                                            }
+                                                                                                                                            .highlights img {
+                                                                                                                                                width: 100%;
+                                                                                                                                                max-width: 100%;
+                                                                                                                                            }
+                                                                                                                                            .sticker img {
+                                                                                                                                                overflow: none;
+                                                                                                                                                width: 66.6666666667%;
+                                                                                                                                                min-width: 0;
+                                                                                                                                            }
