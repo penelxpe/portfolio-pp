@@ -3,6 +3,10 @@
                                                                                         cursor: default;
                                                                                     }
                                                                                     
+                                                                                    h3 {
+                                                                                        line-height: 2;
+                                                                                    }
+                                                                                    
                                                                                     body.homepage {
                                                                                         position: relative;
                                                                                         background: transparent;
