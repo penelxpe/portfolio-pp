@@ -68,9 +68,18 @@ body {
 }
 
 .div3 {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
     width: 100%;
     align-self: flex-start;
     text-align: left;
+}
+
+.div3 > h2 {
+    margin: 0;
+    padding: 0;
+    line-height: 1.1;
 }
 
 .div3 .div4 {

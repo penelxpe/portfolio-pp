@@ -195,6 +195,7 @@
                                                                                                                                                     scroll-snap-align: start;
                                                                                                                                                 }
                                                                                                                                                 .gallery-slider__button {
+                                                                                                                                                    margin-top: 2%;
                                                                                                                                                     position: absolute;
                                                                                                                                                     top: 107%;
                                                                                                                                                     z-index: 1;
