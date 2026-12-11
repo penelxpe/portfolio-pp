@@ -8,6 +8,7 @@ body {
     padding: 0;
 }
 
+
 /* VIDEO SECTION */
 
 .video-section {
@@ -83,13 +84,14 @@ body {
 .subvideo-videos {
     display: flex;
     align-items: flex-start;
-    gap: 14px;
+    gap: 24px;
     width: 33.3333%;
 }
 
 .subvideo {
     display: flex;
     flex-direction: column;
+    padding-top: 8%;
     gap: 14px;
     flex: auto;
     min-width: 0;
