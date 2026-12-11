@@ -88,8 +88,17 @@ body {
 }
 
 .subvideo {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
     flex: auto;
     min-width: 0;
+}
+
+.subvideo h2 {
+    margin: 0;
+    padding: 0;
+    line-height: 1.1;
 }
 
 .subvideo video {
